@@ -1,38 +1,37 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to create boards/lists and collaborate on shared boards.
+* Users can use a demo log in to explore the site.
 * Changes made by the user will not persist without logging in
-* Logged in users are directed to their personal boards.
+* Logged in users are directed to their personal page.
 * Logged out users are directed to a the home page.
 
-## 2. Boards
+## 2. TBR
 
-* Users can view their personal and shared boards.
-* Users can create new boards.
+* Users can view their personal TBR (to be read) boards.
+* Users can create new TBR boards.
 * Users can edit and delete their own boards.
 
-## 3. Lists
+## 3. Books
 
-* Users can view the lists on their personal and shared boards.
-* Users can add new lists to their boards.
-* Users can edit and delete their lists.
+* Users can view the books on their personal boards.
+* Users can add new books to their boards.
+* Users can edit and delete their books.
 
-## 4. Cards
+## 4. Recommendations
 
-* Users can view the cards contained in their personal and shared lists.
-* Users can add new cards to their lists.
-* Users can edit and delete their cards.
+* Users can view the site-wide recommendations.
+* Users can add new recommendations to the individual books/series if the specific recommendation isn't already there.
+* Users can edit and delete their recommendations.
 
 
-## 5. Comments
+## 5. Voting
 
-* Users can view card comments.
-* Users can create new comments.
-* Users can only edit and delete their own comments.
+* Users can upvote a recommendation they agree with.
+* Users can remove their upvotes.
 
-## 6. Bonus Features (Coming soon!)
+## 6. Reviews
 
-* Users can create labels on their cards to assist with organization.
-* Users can drag and drop their lists to easily edit the ordering of their boards.
-* Users can share their boards with other Mello users.
+* Users can view the reviews of any book/series on the site.
+* Users can create their own review for any book/series on the site.
+* Users can edit and delete their reviews. 
